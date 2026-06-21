@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Currency Converter | Digital Heroes</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="header">
+            <h1>Global Currency Converter</h1>
+            <p>Fast • Free • Accurate</p>
+        </div>
+
+        <div class="input-group">
+            <label>Amount</label>
+            <input
+                type="number"
+                id="amount"
+                placeholder="Enter Amount"
+                value="1"
+            >
+        </div>
+
+        <div class="currency-container">
+
+            <div class="currency-box">
+                <label>From</label>
+                <select id="fromCurrency"></select>
+            </div>
+
+            <button id="swapBtn">⇄</button>
+
+            <div class="currency-box">
+                <label>To</label>
+                <select id="toCurrency"></select>
+            </div>
+
+        </div>
+
+        <button id="convertBtn">
+            Convert Currency
+        </button>
+
+        <div id="loader" class="loader hidden"></div>
+
+        <div class="result-card">
+            <h2 id="result">
+                Enter amount and convert
+            </h2>
+
+            <p id="rateInfo"></p>
+        </div>
+
+        <div class="history-card">
+            <h3>Recent Conversions</h3>
+            <ul id="historyList"></ul>
+        </div>
+
+        <div class="footer">
+
+            <a
+                href="https://digitalheroesco.com"
+                target="_blank"
+            >
+                <button class="dh-btn">
+                    Built for Digital Heroes
+                </button>
+            </a>
+
+            <div class="developer">
+                <h4>Akshat Anand</h4>
+                <p>aksana5204@gmail.com</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
